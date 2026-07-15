@@ -69,6 +69,27 @@ interests:
 ![Postman](https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 
+#### Cloud
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+
+</div>
+
+---
+
+### 🏅 Certifications
+
+<div align="center">
+<a href="https://www.credly.com/badges/4ea90f19-123b-4f6b-a733-73464d4bfb2d/public_url">
+  <img src="https://images.credly.com/size/200x200/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="150" />
+</a>
+
+**AWS Certified Cloud Practitioner**
+<br/>
+<sub>Issued by Amazon Web Services Training and Certification</sub>
+<br/><br/>
+<a href="https://www.credly.com/badges/4ea90f19-123b-4f6b-a733-73464d4bfb2d/public_url">
+  <img src="https://img.shields.io/badge/Verify%20on%20Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Verify on Credly" />
+</a>
 </div>
 
 ---
