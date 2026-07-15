@@ -79,17 +79,36 @@ interests:
 ### 🏅 Certifications
 
 <div align="center">
-<a href="https://www.credly.com/badges/4ea90f19-123b-4f6b-a733-73464d4bfb2d/public_url">
-  <img src="https://images.credly.com/size/200x200/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="150" />
-</a>
-
-**AWS Certified Cloud Practitioner**
-<br/>
-<sub>Issued by Amazon Web Services Training and Certification</sub>
-<br/><br/>
-<a href="https://www.credly.com/badges/4ea90f19-123b-4f6b-a733-73464d4bfb2d/public_url">
-  <img src="https://img.shields.io/badge/Verify%20on%20Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Verify on Credly" />
-</a>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/badges/4ea90f19-123b-4f6b-a733-73464d4bfb2d/public_url">
+        <img src="https://images.credly.com/size/200x200/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="150" />
+      </a>
+      <br/><br/>
+      <strong>AWS Certified Cloud Practitioner</strong>
+      <br/>
+      <sub>Amazon Web Services</sub>
+      <br/><br/>
+      <a href="https://www.credly.com/badges/4ea90f19-123b-4f6b-a733-73464d4bfb2d/public_url">
+        <img src="https://img.shields.io/badge/Verify-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Verify" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/badges/d29b366a-d86d-4620-aa29-8d1621039beb/public_url">
+        <img src="https://images.credly.com/size/200x200/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/image.png" alt="AWS Educate Introduction to Generative AI" width="150" />
+      </a>
+      <br/><br/>
+      <strong>AWS Educate Introduction to Generative AI</strong>
+      <br/>
+      <sub>Amazon Web Services</sub>
+      <br/><br/>
+      <a href="https://www.credly.com/badges/d29b366a-d86d-4620-aa29-8d1621039beb/public_url">
+        <img src="https://img.shields.io/badge/Verify-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Verify" />
+      </a>
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
