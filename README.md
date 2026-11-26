@@ -1,12 +1,16 @@
- <div align="center">
+ # Fahari Alam Rashed
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=220&section=header&text=Fahari%20Alam%20Rashed&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20AWS%20%7C%20Infrastructure%20as%20Code&descSize=15&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" />
+### Cloud & DevOps Engineer | AWS | Infrastructure as Code
 
-<a href="https://github.com/Fahari04">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Cloud+Infrastructure+on+AWS;Automating+Infrastructure+with+Terraform;Containerizing+Applications+with+Docker;Deploying+Applications+with+Kubernetes;Exploring+AI+and+Cloud+Technologies" />
-</a>
+<p align="center">
+  <strong>Building Cloud Infrastructure on AWS</strong><br/>
+  Automating Infrastructure with Terraform<br/>
+  Containerizing Applications with Docker<br/>
+  Deploying Applications with Kubernetes<br/>
+  Exploring AI and Cloud Technologies
+</p>
 
-</div>
+
 
 ---
 
