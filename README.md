@@ -1,6 +1,5 @@
  # Fahari Alam Rashed
-
-### Cloud & DevOps Engineer | AWS | Infrastructure as Code
+ ## Cloud & DevOps Engineer
 
 <div align="center">
 
