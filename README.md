@@ -18,9 +18,10 @@
 name: Fahari
 location: Bangladesh
 roles:
+  - Cloud Engineer
   - Software Engineer
   - Data Engineer
-  - Business Analyst
+  
 
 currently_working_on: AI-powered applications with Google Gemini
 learning: Advanced cloud architectures & MLOps pipelines
